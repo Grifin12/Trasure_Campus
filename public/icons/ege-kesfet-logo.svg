@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" fill="none">
+  <defs>
+    <clipPath id="ege-inner-disc">
+      <circle cx="64" cy="64" r="46" />
+    </clipPath>
+  </defs>
+
+  <!-- Ege logosundan ilham alan dairesel dış çerçeve (Canlı Ege Gökyüzü & İndigo) -->
+  <circle cx="64" cy="64" r="61" fill="#0EA5E9" />
+  <circle cx="64" cy="64" r="56.5" fill="#FFFFFF" />
+  <circle cx="64" cy="64" r="53" fill="#3B429F" />
+
+  <!-- Keşif pusulası yön işaretleri (Kuzey / Doğu / Güney / Batı) -->
+  <path d="M64 12 L66.6 17.2 L61.4 17.2 Z" fill="#F59E0B" />
+  <circle cx="113.5" cy="64" r="2.2" fill="#6ECEEB" />
+  <circle cx="64" cy="113.5" r="2.2" fill="#6ECEEB" />
+  <circle cx="14.5" cy="64" r="2.2" fill="#6ECEEB" />
+
+  <!-- İç deniz diski -->
+  <circle cx="64" cy="64" r="46" fill="#FFFFFF" />
+
+  <!-- Ege Üniversitesi resmi amblemindeki karakteristik taraklı Ege dalgaları -->
+  <g clip-path="url(#ege-inner-disc)">
+    <!-- Üst dalga bandı -->
+    <path
+      d="M14 40 Q22 33 30 40 Q38 47 46 40 Q54 33 62 40 Q70 47 78 40 Q86 33 94 40 Q102 47 114 40 L114 47.5 Q102 54.5 94 47.5 Q86 40.5 78 47.5 Q70 54.5 62 47.5 Q54 40.5 46 47.5 Q38 54.5 30 47.5 Q22 40.5 14 47.5 Z"
+      fill="#BAE6FD"
+    />
+    <!-- Orta dalga bandı -->
+    <path
+      d="M14 59 Q22 52 30 59 Q38 66 46 59 Q54 52 62 59 Q70 66 78 59 Q86 52 94 59 Q102 66 114 59 L114 67 Q102 74 94 67 Q86 60 78 67 Q70 74 62 67 Q54 60 46 67 Q38 74 30 67 Q22 60 14 67 Z"
+      fill="#6ECEEB"
+    />
+    <!-- Alt dalga bandı -->
+    <path
+      d="M14 78.5 Q22 71.5 30 78.5 Q38 85.5 46 78.5 Q54 71.5 62 78.5 Q70 85.5 78 78.5 Q86 71.5 94 78.5 Q102 85.5 114 78.5 L114 86.5 Q102 93.5 94 86.5 Q86 79.5 78 86.5 Q70 93.5 62 86.5 Q54 79.5 46 86.5 Q38 93.5 30 86.5 Q22 79.5 14 86.5 Z"
+      fill="#6ECEEB"
+    />
+    <!-- Taban deniz vurgusu -->
+    <path
+      d="M14 97.5 Q26 91 38 97.5 Q50 104 64 97.5 Q78 91 90 97.5 Q102 104 114 97.5 L114 114 L14 114 Z"
+      fill="#0EA5E9"
+      fill-opacity="0.22"
+    />
+  </g>
+
+  <!-- Resmi Ege "e" siluetini çağrıştıran modern keşif "e" harfi -->
+  <path
+    fill-rule="evenodd"
+    clip-rule="evenodd"
+    d="M64 38 C49.1 38 37.5 49.6 37.5 64 C37.5 78.4 49.1 90 64 90 C74.6 90 83.7 84.1 87.9 75.3 L74.7 75.3 C71.7 78.2 68.1 79.6 64 79.6 C55.9 79.6 49.6 74.4 48.6 67.3 L90.2 67.3 C90.4 66.2 90.5 65.1 90.5 64 C90.5 49.6 78.9 38 64 38 Z M48.9 58.6 C50.7 51.9 56.6 48.1 64 48.1 C71.4 48.1 77.2 51.9 79 58.6 L48.9 58.6 Z"
+    fill="#3B429F"
+  />
+
+  <!-- Güneşli Altın Keşif Kıvılcımı (4 köşeli pusula yıldızı, sağ üst) -->
+  <path
+    d="M93 24 L95.4 31.6 L103 34 L95.4 36.4 L93 44 L90.6 36.4 L83 34 L90.6 31.6 Z"
+    fill="#F59E0B"
+  />
+  <circle cx="93" cy="34" r="2.2" fill="#FFFFFF" />
+</svg>

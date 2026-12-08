@@ -1,0 +1,20 @@
+{
+  "name": "Ege'yi Keşfet — Bornova Kampüsü Hazine Avı",
+  "short_name": "Ege'yi Keşfet",
+  "description": "Ege Üniversitesi Bornova Kampüsü 12 Aylık İnteraktif Hazine Avı, Kampüs Haritası ve Pasaport Deneyimi",
+  "lang": "tr",
+  "start_url": "/",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "theme_color": "#0EA5E9",
+  "background_color": "#F6FBFF",
+  "categories": ["education", "navigation", "lifestyle"],
+  "icons": [
+    {
+      "src": "/icons/ege-kesfet-logo.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
